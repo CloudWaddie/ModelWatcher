@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796072588661,
+  "timestamp": 1796121151511,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -4430,7 +4430,7 @@
       "id": "cherryblossom",
       "displayName": "GPT-Image-1.5",
       "provider": "openai",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -5168,7 +5168,7 @@
       "id": "chestnut",
       "displayName": "GPT-Image-1.5",
       "provider": "openai",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -11849,6 +11849,23 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "hy3d-3.6",
+      "displayName": "Hy3D 3.6",
+      "provider": "tencent",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "agents": [
+          "agon_blender"
+        ]
+      },
+      "inputModalities": [
+        "text",
+        "image"
+      ]
     }
   ],
   "providers": [
@@ -13667,11 +13684,6 @@
     {
       "id": "plover",
       "displayName": "plover",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lithium-1112",
-      "displayName": "lithium-1112",
       "logoName": "private.png"
     },
     {
@@ -17145,6 +17157,13 @@
       "id": "wyoming",
       "image": {
         "perImage": 0.007
+      }
+    },
+    {
+      "id": "lithium-1112",
+      "text": {
+        "input": 0.3,
+        "output": 0.9
       }
     },
     {
