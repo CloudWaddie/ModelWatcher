@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796121151511,
+  "timestamp": 1796200613830,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -11866,6 +11866,42 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "ergo-1.0",
+      "displayName": "Amazon Ergo",
+      "provider": "amazonbedrock",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg",
+          "ascii"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_html",
+          "fullstack",
+          "fullstack_gamedev",
+          "nativeapps",
+          "mobileapps",
+          "agentic_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_dataviz",
+          "agon_slides",
+          "agon_slides_html"
+        ]
+      },
+      "inputModalities": [
+        "text"
+      ]
     }
   ],
   "providers": [
@@ -13714,6 +13750,17 @@
     {
       "id": "iowa",
       "displayName": "iowa",
+      "logoName": "private.png"
+    },
+    {
+      "id": "amazonbedrock",
+      "displayName": "Amazon",
+      "logoName": "amazon-logo.png",
+      "website": "https://aws.amazon.com/bedrock"
+    },
+    {
+      "id": "arbela",
+      "displayName": "arbela",
       "logoName": "private.png"
     }
   ],
@@ -17254,6 +17301,14 @@
         "input": 0.7,
         "output": 2.1,
         "cachedInput": 0.07
+      }
+    },
+    {
+      "id": "ergo-1.0",
+      "text": {
+        "input": 1,
+        "output": 3,
+        "cachedInput": 0.03
       }
     }
   ]
