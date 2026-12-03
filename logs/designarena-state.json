@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796200613830,
+  "timestamp": 1796296110551,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -8940,7 +8940,7 @@
       "id": "gemini-omni-flash-1.1",
       "displayName": "Gemini Omni 1.1 Flash",
       "provider": "google",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -11289,6 +11289,46 @@
       }
     },
     {
+      "id": "ohio",
+      "displayName": "Muse Wonder Full",
+      "provider": "meta",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg",
+          "ascii"
+        ],
+        "agents": [
+          "agon_webapps",
+          "fullstack",
+          "agon_godot",
+          "agon_slides",
+          "agon_slides_html",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agentic_3d",
+          "agon_dataviz",
+          "agon_blender",
+          "nativeapps",
+          "mobileapps",
+          "agon_code_art",
+          "agon_code_video"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
       "id": "claude-fable-5-2",
       "displayName": "Claude Fable 5.2",
       "provider": "anthropic",
@@ -11902,6 +11942,64 @@
       "inputModalities": [
         "text"
       ]
+    },
+    {
+      "id": "glm-5.4",
+      "displayName": "GLM 5.4",
+      "provider": "zhipu",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "mobileapps",
+          "agon_webapps",
+          "nativeapps",
+          "fullstack",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_blender",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_html",
+          "agon_dataviz",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
+      "id": "seed-tts-3.0",
+      "displayName": "Seed TTS 3.0",
+      "provider": "bytedance",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "tts"
+        ]
+      }
     }
   ],
   "providers": [
@@ -13705,11 +13803,6 @@
     {
       "id": "montana",
       "displayName": "montana",
-      "logoName": "private.png"
-    },
-    {
-      "id": "ohio",
-      "displayName": "ohio",
       "logoName": "private.png"
     },
     {
@@ -17309,6 +17402,21 @@
         "input": 1,
         "output": 3,
         "cachedInput": 0.03
+      }
+    },
+    {
+      "id": "glm-5.4",
+      "text": {
+        "input": 1.4,
+        "output": 4.4,
+        "cachedInput": 0.26
+      }
+    },
+    {
+      "id": "seed-tts-3.0",
+      "text": {
+        "input": 20,
+        "output": 0
       }
     }
   ]
