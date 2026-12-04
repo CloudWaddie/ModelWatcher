@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796370014485,
+  "timestamp": 1796427786551,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -9499,7 +9499,7 @@
       "id": "replit-slides",
       "displayName": "Replit",
       "provider": "replit",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -11509,6 +11509,20 @@
       "inputModalities": [
         "text"
       ]
+    },
+    {
+      "id": "plover",
+      "displayName": "Spero v1",
+      "provider": "patientdesk",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "tts",
+          "audiorealism"
+        ]
+      }
     },
     {
       "id": "gemini-4-hydrogen",
@@ -13955,9 +13969,10 @@
       "website": "https://aws.amazon.com/bedrock"
     },
     {
-      "id": "arbela",
-      "displayName": "arbela",
-      "logoName": "private.png"
+      "id": "patientdesk",
+      "displayName": "PatientDesk",
+      "logoName": "spero-logo.png",
+      "website": "https://spero.patientdesk.ai"
     }
   ],
   "pricing": [
@@ -17389,6 +17404,13 @@
       "id": "ernie-5-5-flash-preview",
       "text": {
         "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "plover",
+      "text": {
+        "input": 20,
         "output": 0
       }
     },
