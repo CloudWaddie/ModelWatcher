@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796296110551,
+  "timestamp": 1796370014485,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -10613,6 +10613,32 @@
       }
     },
     {
+      "id": "flux-3.1-image",
+      "displayName": "FLUX 3.1 Image",
+      "provider": "black_forest_labs",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image"
+        ]
+      }
+    },
+    {
+      "id": "flux-3.1-image-edit",
+      "displayName": "FLUX 3.1 Image Edit",
+      "provider": "black_forest_labs",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "imagetoimage"
+        ]
+      }
+    },
+    {
       "id": "muse-spark-open",
       "displayName": "Muse Spark Open (xhigh)",
       "provider": "meta",
@@ -11944,6 +11970,45 @@
       ]
     },
     {
+      "id": "arbela",
+      "displayName": "MiniMax-M4",
+      "provider": "minimax",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg",
+          "ascii"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_html",
+          "fullstack",
+          "fullstack_gamedev",
+          "nativeapps",
+          "mobileapps",
+          "agentic_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_dataviz",
+          "agon_slides",
+          "agon_slides_html"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "glm-5.4",
       "displayName": "GLM 5.4",
       "provider": "zhipu",
@@ -12000,6 +12065,44 @@
           "tts"
         ]
       }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B",
+      "provider": "alibaba",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg",
+          "ascii"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_html",
+          "fullstack",
+          "fullstack_gamedev",
+          "nativeapps",
+          "mobileapps",
+          "agentic_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_dataviz",
+          "agon_slides",
+          "agon_slides_html"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
     }
   ],
   "providers": [
@@ -16984,6 +17087,18 @@
       }
     },
     {
+      "id": "flux-3.1-image",
+      "image": {
+        "perImage": 0.03
+      }
+    },
+    {
+      "id": "flux-3.1-image-edit",
+      "image": {
+        "perImage": 0.03
+      }
+    },
+    {
       "id": "muse-spark-open",
       "text": {
         "input": 1.25,
@@ -17405,6 +17520,14 @@
       }
     },
     {
+      "id": "arbela",
+      "text": {
+        "input": 0.8,
+        "output": 3.1,
+        "cachedInput": 0.05
+      }
+    },
+    {
       "id": "glm-5.4",
       "text": {
         "input": 1.4,
@@ -17417,6 +17540,14 @@
       "text": {
         "input": 20,
         "output": 0
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "text": {
+        "input": 0.06,
+        "output": 0.36,
+        "cachedInput": 0.003
       }
     }
   ]
