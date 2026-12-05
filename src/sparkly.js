@@ -3,7 +3,7 @@ import { appendFileSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const MAX_EVIDENCE_CHARS = 24000;
+const MAX_EVIDENCE_CHARS = 800_000;
 const SOURCE_LABELS = {
   app_strings: 'App strings',
   client_code: 'Client code',
