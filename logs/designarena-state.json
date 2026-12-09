@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796793872229,
+  "timestamp": 1796847807841,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -594,7 +594,7 @@
       "id": "flux-kontext-pro",
       "displayName": "FLUX.1 Kontext Pro",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -609,7 +609,7 @@
       "id": "flux-kontext-max",
       "displayName": "FLUX.1 Kontext Max",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -639,7 +639,7 @@
       "id": "flux-pro-1.1-ultra",
       "displayName": "FLUX.1 [pro] Ultra",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -729,7 +729,7 @@
       "id": "flux-kontext-pro-edit",
       "displayName": "FLUX Kontext Pro Edit",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -742,7 +742,7 @@
       "id": "flux-kontext-max-edit",
       "displayName": "FLUX Kontext Max Edit",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -820,7 +820,7 @@
       "id": "seedream-4.0",
       "displayName": "Seedream 4.0",
       "provider": "bytedance",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -901,7 +901,7 @@
       "id": "seedream-v45-edit",
       "displayName": "Seedream 4.5 Edit",
       "provider": "bytedance",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -927,7 +927,7 @@
       "id": "seedream-v4-edit",
       "displayName": "Seedream 4.0 Edit",
       "provider": "bytedance",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -940,7 +940,7 @@
       "id": "seedream-v4-edit-4k",
       "displayName": "Seedream 4.0 Edit 4K",
       "provider": "bytedance",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -2124,7 +2124,7 @@
       "id": "kling-v2.6-pro",
       "displayName": "Kling v2.6 Pro",
       "provider": "klingai",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -2656,7 +2656,7 @@
       "id": "ltx-2-19b",
       "displayName": "LTX-2 19B",
       "provider": "ltx",
-      "active": true,
+      "active": false,
       "openSource": true,
       "router": false,
       "arenas": {
@@ -7349,7 +7349,7 @@
       "id": "mai-image-2.5",
       "displayName": "MAI-Image-2.5",
       "provider": "microsoft",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -9339,7 +9339,7 @@
       "id": "mai-image-2.6-flash",
       "displayName": "MAI-Image-2.6 Flash",
       "provider": "microsoft",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -10142,7 +10142,7 @@
       "id": "flux-3-image-edit",
       "displayName": "FLUX 3 Image Edit",
       "provider": "black_forest_labs",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -12132,6 +12132,44 @@
       ]
     },
     {
+      "id": "delaware",
+      "displayName": "FLUX 3.1 Video (Quality)",
+      "provider": "black_forest_labs",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "multitovideo",
+          "multimodaltovideo",
+          "video",
+          "imagetovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
+      "id": "maryland",
+      "displayName": "FLUX 3.1 Video (Fast)",
+      "provider": "black_forest_labs",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "multitovideo",
+          "multimodaltovideo",
+          "video",
+          "imagetovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
       "id": "nano-banana-3",
       "displayName": "Nano Banana 3",
       "provider": "google",
@@ -14048,6 +14086,41 @@
     {
       "id": "maryland",
       "displayName": "Maryland",
+      "logoName": "private.png"
+    },
+    {
+      "id": "buoy",
+      "displayName": "buoy",
+      "logoName": "private.png"
+    },
+    {
+      "id": "jetty",
+      "displayName": "jetty",
+      "logoName": "private.png"
+    },
+    {
+      "id": "shoal",
+      "displayName": "shoal",
+      "logoName": "private.png"
+    },
+    {
+      "id": "pier",
+      "displayName": "pier",
+      "logoName": "private.png"
+    },
+    {
+      "id": "sleet",
+      "displayName": "sleet",
+      "logoName": "private.png"
+    },
+    {
+      "id": "lychee-dc13",
+      "displayName": "lychee-dc13",
+      "logoName": "private.png"
+    },
+    {
+      "id": "lychee-de1",
+      "displayName": "lychee-de1",
       "logoName": "private.png"
     },
     {
