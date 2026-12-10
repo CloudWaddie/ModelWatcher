@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796847807841,
+  "timestamp": 1796894256661,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -11895,6 +11895,25 @@
       }
     },
     {
+      "id": "iowa",
+      "displayName": "Boreal-H3",
+      "provider": "creatify",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "multitovideo",
+          "multimodaltovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
       "id": "solar-mini4-5-preview",
       "displayName": "Solar Mini 4.5 Preview",
       "provider": "upstage",
@@ -14068,9 +14087,10 @@
       "logoName": "private.png"
     },
     {
-      "id": "iowa",
-      "displayName": "iowa",
-      "logoName": "private.png"
+      "id": "creatify",
+      "displayName": "Creatify",
+      "logoName": "creatify-logo.png",
+      "website": "https://creatify.ai"
     },
     {
       "id": "amazonbedrock",
@@ -17671,6 +17691,12 @@
         "input": 0.15,
         "output": 0.5,
         "cachedInput": 0.015
+      }
+    },
+    {
+      "id": "iowa",
+      "video": {
+        "perSecond": 0.04
       }
     },
     {
