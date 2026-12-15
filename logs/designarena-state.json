@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797233655009,
+  "timestamp": 1797310050685,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -7240,6 +7240,51 @@
       ]
     },
     {
+      "id": "step-5",
+      "displayName": "Step 5",
+      "provider": "stepfun",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_dataviz",
+          "agon_godot",
+          "agentic_gamedev",
+          "agentic_3d",
+          "fullstack",
+          "fullstack_gamedev",
+          "mobileapps",
+          "nativeapps",
+          "agon_blender",
+          "agon_html",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "cartesia-sonic-3-5",
       "displayName": "Cartesia Sonic 3.5",
       "provider": "cartesia",
@@ -10816,6 +10861,51 @@
       "modeOf": "deepseek-v4-1-flash"
     },
     {
+      "id": "deepseek-v4-1-flash-1214",
+      "displayName": "DeepSeek-V4.1-Flash (1214)",
+      "provider": "deepseek",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_dataviz",
+          "agon_godot",
+          "agentic_gamedev",
+          "agentic_3d",
+          "fullstack",
+          "fullstack_gamedev",
+          "mobileapps",
+          "nativeapps",
+          "agon_blender",
+          "agon_html",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ],
+      "modeOf": "deepseek-v4-1-flash"
+    },
+    {
       "id": "spruce",
       "displayName": "GPT Image 2.6 Flare (quality: low, complexity: medium)",
       "provider": "openai",
@@ -10952,6 +11042,24 @@
     {
       "id": "kling-v4",
       "displayName": "Kling 4.0",
+      "provider": "klingai",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "multitovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
+      "id": "kling-v4.5-preview",
+      "displayName": "Kling 4.5 Preview",
       "provider": "klingai",
       "active": true,
       "openSource": false,
@@ -12056,6 +12164,45 @@
         "image",
         "video"
       ]
+    },
+    {
+      "id": "minimax-m4-highspeed",
+      "displayName": "MiniMax-M4-Highspeed",
+      "provider": "minimax",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_html",
+          "fullstack",
+          "fullstack_gamedev",
+          "nativeapps",
+          "mobileapps",
+          "agentic_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_dataviz",
+          "agon_slides",
+          "agon_slides_html"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "modeOf": "arbela"
     },
     {
       "id": "glm-5.4",
@@ -14192,6 +14339,21 @@
       "logoName": "private.png"
     },
     {
+      "id": "michigan",
+      "displayName": "michigan",
+      "logoName": "private.png"
+    },
+    {
+      "id": "fjord",
+      "displayName": "fjord",
+      "logoName": "private.png"
+    },
+    {
+      "id": "inlet",
+      "displayName": "inlet",
+      "logoName": "private.png"
+    },
+    {
       "id": "patientdesk",
       "displayName": "PatientDesk",
       "logoName": "spero-logo.png",
@@ -16305,6 +16467,14 @@
       }
     },
     {
+      "id": "step-5",
+      "text": {
+        "input": 1,
+        "output": 2.7,
+        "cachedInput": 0.1
+      }
+    },
+    {
       "id": "cartesia-sonic-3-5",
       "text": {
         "input": 50,
@@ -17400,6 +17570,14 @@
       }
     },
     {
+      "id": "deepseek-v4-1-flash-1214",
+      "text": {
+        "input": 0.3,
+        "output": 1.2,
+        "cachedInput": 0.006
+      }
+    },
+    {
       "id": "spruce",
       "text": {
         "input": 5,
@@ -17454,6 +17632,12 @@
       "id": "plywood",
       "video": {
         "perSecond": 0.02
+      }
+    },
+    {
+      "id": "kling-v4.5-preview",
+      "video": {
+        "perSecond": 0.197
       }
     },
     {
@@ -17776,6 +17960,14 @@
         "input": 0.8,
         "output": 3.1,
         "cachedInput": 0.05
+      }
+    },
+    {
+      "id": "minimax-m4-highspeed",
+      "text": {
+        "input": 1.6,
+        "output": 6.2,
+        "cachedInput": 0.1
       }
     },
     {
