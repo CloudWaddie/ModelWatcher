@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797473250859,
+  "timestamp": 1797499772911,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -12522,6 +12522,34 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "p-image-2-speed",
+      "displayName": "P-Image-2 (Speed)",
+      "provider": "pruna",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "imagetoimage"
+        ]
+      }
+    },
+    {
+      "id": "p-image-2-max",
+      "displayName": "P-Image-2 (Max)",
+      "provider": "pruna",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "imagetoimage"
+        ]
+      }
     }
   ],
   "providers": [
@@ -18091,6 +18119,18 @@
       "id": "muse-image-2.0",
       "image": {
         "perImage": 0.01
+      }
+    },
+    {
+      "id": "p-image-2-speed",
+      "image": {
+        "perImage": 0.006
+      }
+    },
+    {
+      "id": "p-image-2-max",
+      "image": {
+        "perImage": 0.03
       }
     }
   ]
