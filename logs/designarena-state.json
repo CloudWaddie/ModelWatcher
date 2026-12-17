@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797423251854,
+  "timestamp": 1797473250859,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -12398,6 +12398,34 @@
       ]
     },
     {
+      "id": "buoy",
+      "displayName": "P-Image-2 (Cost)",
+      "provider": "pruna",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "imagetoimage"
+        ]
+      }
+    },
+    {
+      "id": "shoal",
+      "displayName": "P-Image-2 (Quality)",
+      "provider": "pruna",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "imagetoimage"
+        ]
+      }
+    },
+    {
       "id": "gpt-6.3-astra-max",
       "displayName": "GPT-6.3 Astra (max)",
       "provider": "openai",
@@ -12443,6 +12471,26 @@
       ]
     },
     {
+      "id": "titanium_pegasus",
+      "displayName": "Muse Video 2",
+      "provider": "meta",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "multitovideo",
+          "multimodaltovideo",
+          "videotovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
       "id": "inlet",
       "displayName": "Arrow 2.5 Telos",
       "provider": "quiver",
@@ -12454,6 +12502,26 @@
           "svg"
         ]
       }
+    },
+    {
+      "id": "muse-image-2.0",
+      "displayName": "Muse Image 2",
+      "provider": "meta",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "logo",
+          "graphicdesign",
+          "imagetoimage"
+        ]
+      },
+      "inputModalities": [
+        "text",
+        "image"
+      ]
     }
   ],
   "providers": [
@@ -14265,11 +14333,6 @@
       "logoName": "private.png"
     },
     {
-      "id": "plover",
-      "displayName": "plover",
-      "logoName": "private.png"
-    },
-    {
       "id": "virginia",
       "displayName": "virginia",
       "logoName": "private.png"
@@ -14302,28 +14365,8 @@
       "website": "https://aws.amazon.com/bedrock"
     },
     {
-      "id": "delaware",
-      "displayName": "Delaware",
-      "logoName": "private.png"
-    },
-    {
-      "id": "maryland",
-      "displayName": "Maryland",
-      "logoName": "private.png"
-    },
-    {
-      "id": "buoy",
-      "displayName": "buoy",
-      "logoName": "private.png"
-    },
-    {
       "id": "jetty",
       "displayName": "jetty",
-      "logoName": "private.png"
-    },
-    {
-      "id": "shoal",
-      "displayName": "shoal",
       "logoName": "private.png"
     },
     {
@@ -14347,11 +14390,6 @@
       "logoName": "private.png"
     },
     {
-      "id": "titanium_pegasus",
-      "displayName": "Titanium Pegasus",
-      "logoName": "private.png"
-    },
-    {
       "id": "michigan",
       "displayName": "michigan",
       "logoName": "private.png"
@@ -14359,11 +14397,6 @@
     {
       "id": "fjord",
       "displayName": "fjord",
-      "logoName": "private.png"
-    },
-    {
-      "id": "inlet",
-      "displayName": "inlet",
       "logoName": "private.png"
     },
     {
@@ -18027,6 +18060,18 @@
       }
     },
     {
+      "id": "buoy",
+      "image": {
+        "perImage": 0.003
+      }
+    },
+    {
+      "id": "shoal",
+      "image": {
+        "perImage": 0.008
+      }
+    },
+    {
       "id": "gpt-6.3-astra-max",
       "text": {
         "input": 8,
@@ -18040,6 +18085,12 @@
       "text": {
         "input": 6,
         "output": 30
+      }
+    },
+    {
+      "id": "muse-image-2.0",
+      "image": {
+        "perImage": 0.01
       }
     }
   ]
