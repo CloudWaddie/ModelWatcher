@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797580557896,
+  "timestamp": 1797622578170,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -8786,6 +8786,25 @@
       }
     },
     {
+      "id": "seedance-2.6",
+      "displayName": "Seedance 2.6",
+      "provider": "bytedance",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "multitovideo",
+          "multimodaltovideo"
+        ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
       "id": "cortado",
       "displayName": "GLM-5.3",
       "provider": "zhipu",
@@ -8923,6 +8942,29 @@
           "video",
           "imagetovideo"
         ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
+      "id": "happy-wan",
+      "displayName": "HappyWan",
+      "provider": "alibaba",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "videotovideo",
+          "multitovideo",
+          "multimodaltovideo"
+        ]
+      },
+      "display": {
+        "logoName": "alibaba.png"
       },
       "video": {
         "generatesAudio": true
@@ -11701,6 +11743,53 @@
           "fullstack_gamedev",
           "mobileapps",
           "nativeapps"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "file"
+      ]
+    },
+    {
+      "id": "gemini-helium",
+      "displayName": "Gemini Helium",
+      "provider": "google",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_dataviz",
+          "agon_godot",
+          "agentic_gamedev",
+          "agentic_3d",
+          "fullstack",
+          "fullstack_gamedev",
+          "mobileapps",
+          "nativeapps",
+          "agon_blender",
+          "agon_html",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
         ]
       },
       "vision": true,
@@ -17070,6 +17159,12 @@
       }
     },
     {
+      "id": "seedance-2.6",
+      "video": {
+        "perSecond": 1.944
+      }
+    },
+    {
       "id": "cortado",
       "text": {
         "input": 1.4,
@@ -17117,6 +17212,13 @@
       "id": "wan-v3.0-t2v",
       "video": {
         "perSecond": 0.2
+      }
+    },
+    {
+      "id": "happy-wan",
+      "video": {
+        "perSecond": 0.2,
+        "perSecondVideoToVideo": 0.4
       }
     },
     {
@@ -18008,6 +18110,14 @@
         "input": 3,
         "output": 15,
         "cachedInput": 0.15
+      }
+    },
+    {
+      "id": "gemini-helium",
+      "text": {
+        "input": 1.5,
+        "output": 7.5,
+        "cachedInput": 0.075
       }
     },
     {
