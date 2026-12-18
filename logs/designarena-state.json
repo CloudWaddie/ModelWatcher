@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797524538439,
+  "timestamp": 1797580557896,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -12074,6 +12074,94 @@
       ]
     },
     {
+      "id": "mistral-5-flash",
+      "displayName": "Mistral 5 Flash",
+      "provider": "mistral",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "mobileapps",
+          "agon_webapps",
+          "nativeapps",
+          "fullstack",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_blender",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_html",
+          "agon_dataviz",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "id": "mistral-5-nano",
+      "displayName": "Mistral 5 Nano",
+      "provider": "mistral",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "mobileapps",
+          "agon_webapps",
+          "nativeapps",
+          "fullstack",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_blender",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_html",
+          "agon_dataviz",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
       "id": "hy3d-3.6",
       "displayName": "Hy3D 3.6",
       "provider": "tencent",
@@ -18029,6 +18117,22 @@
         "input": 0.7,
         "output": 2.1,
         "cachedInput": 0.07
+      }
+    },
+    {
+      "id": "mistral-5-flash",
+      "text": {
+        "input": 0.21,
+        "output": 0.6,
+        "cachedInput": 0.025
+      }
+    },
+    {
+      "id": "mistral-5-nano",
+      "text": {
+        "input": 0.105,
+        "output": 0.3,
+        "cachedInput": 0.0125
       }
     },
     {
