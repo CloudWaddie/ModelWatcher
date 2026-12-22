@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797857429691,
+  "timestamp": 1797909014651,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -6305,7 +6305,7 @@
       "id": "glm-5-turbo",
       "displayName": "GLM 5 Turbo",
       "provider": "zhipu",
-      "active": true,
+      "active": false,
       "openSource": false,
       "router": false,
       "arenas": {
@@ -12772,6 +12772,94 @@
           "imagetoimage"
         ]
       }
+    },
+    {
+      "id": "claude-opus-5-6",
+      "displayName": "Claude Opus 5.6",
+      "provider": "anthropic",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "mobileapps",
+          "agon_webapps",
+          "nativeapps",
+          "fullstack",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_blender",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_html",
+          "agon_dataviz",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "displayName": "Claude Sonnet 5.6",
+      "provider": "anthropic",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "mobileapps",
+          "agon_webapps",
+          "nativeapps",
+          "fullstack",
+          "agentic_gamedev",
+          "fullstack_gamedev",
+          "agon_godot",
+          "agentic_3d",
+          "agon_blender",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_html",
+          "agon_dataviz",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
     }
   ],
   "providers": [
@@ -12844,11 +12932,6 @@
       "website": "https://replit.com"
     },
     {
-      "id": "firebase",
-      "displayName": "Google",
-      "logoName": "firebase.png"
-    },
-    {
       "id": "aura_build",
       "displayName": "Aura",
       "logoName": "aura-logo.png"
@@ -12879,24 +12962,9 @@
       "logoName": "base44.png"
     },
     {
-      "id": "midjourney",
-      "displayName": "Midjourney",
-      "logoName": "midjourney-logo.png"
-    },
-    {
       "id": "pika",
       "displayName": "Pika",
       "logoName": "pika-labs-logo.png"
-    },
-    {
-      "id": "higgsfield",
-      "displayName": "HiggsField",
-      "logoName": "higgsfield-logo.png"
-    },
-    {
-      "id": "21st_dev",
-      "displayName": "21st.dev",
-      "logoName": "21st-logo-white.png"
     },
     {
       "id": "stitch",
@@ -12914,16 +12982,6 @@
       "logoName": "magic_patterns_logo.png"
     },
     {
-      "id": "lovable-gpt-5",
-      "displayName": "Lovable x OpenAI",
-      "logoName": "lovable-color.png"
-    },
-    {
-      "id": "subframe",
-      "displayName": "Subframe",
-      "logoName": "subframe-logo.png"
-    },
-    {
       "id": "create",
       "displayName": "Anything",
       "logoName": "create-logo.png"
@@ -12932,16 +12990,6 @@
       "id": "floot",
       "displayName": "Floot",
       "logoName": "floot-logo.png"
-    },
-    {
-      "id": "new.website",
-      "displayName": "new.website",
-      "logoName": "new-website-logo.png"
-    },
-    {
-      "id": "jules",
-      "displayName": "Google",
-      "logoName": "jules-logo.png"
     },
     {
       "id": "google-ai-studio",
@@ -12954,34 +13002,14 @@
       "logoName": "macaly.png"
     },
     {
-      "id": "hercules",
-      "displayName": "Hercules",
-      "logoName": "hercules-dark.svg"
-    },
-    {
       "id": "emergent",
       "displayName": "Emergent",
       "logoName": "emergent-logo.svg"
     },
     {
-      "id": "prism",
-      "displayName": "Prism",
-      "logoName": "private.png"
-    },
-    {
       "id": "recraft",
       "displayName": "Recraft",
       "logoName": "recraft.png"
-    },
-    {
-      "id": "wildflower",
-      "displayName": "Wildflower",
-      "logoName": "private.png"
-    },
-    {
-      "id": "bluejay",
-      "displayName": "Blue Jay",
-      "logoName": "private.png"
     },
     {
       "id": "reve",
@@ -13016,24 +13044,6 @@
       "website": "https://gamma.app"
     },
     {
-      "id": "gamma_aurora",
-      "displayName": "Gamma Aurora",
-      "logoName": "gamma-logo.png",
-      "website": "https://labs.gamma.app"
-    },
-    {
-      "id": "gamma_enhanced",
-      "displayName": "Gamma (Enhanced)",
-      "logoName": "private.png",
-      "website": "https://gamma.app"
-    },
-    {
-      "id": "gamma_mcp",
-      "displayName": "Gamma (MCP)",
-      "logoName": "private.png",
-      "website": "https://gamma.app"
-    },
-    {
       "id": "snapdeck",
       "displayName": "Snapdeck",
       "logoName": "snapdeck_logo.png",
@@ -13044,11 +13054,6 @@
       "displayName": "Alai",
       "logoName": "alai-logo.png",
       "website": "https://getalai.com"
-    },
-    {
-      "id": "flames-blue",
-      "displayName": "Flames.blue",
-      "logoName": "flames-logo.png"
     },
     {
       "id": "bytedance",
@@ -13087,16 +13092,6 @@
       "website": "https://krea.ai/"
     },
     {
-      "id": "black_panther",
-      "displayName": "Anonymous",
-      "logoName": "mysterylogo.png"
-    },
-    {
-      "id": "libra",
-      "displayName": "Libra",
-      "logoName": "private.png"
-    },
-    {
       "id": "ai_forever",
       "displayName": "AI Forever",
       "logoName": "KandiskyLogo.jpeg",
@@ -13131,106 +13126,6 @@
       "logoName": "atelier_logo.png"
     },
     {
-      "id": "youware",
-      "displayName": "Youware",
-      "logoName": "youware.jpg"
-    },
-    {
-      "id": "obsidian",
-      "displayName": "Obsidian",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pearl",
-      "displayName": "Pearl",
-      "logoName": "private.png"
-    },
-    {
-      "id": "quartz",
-      "displayName": "Quartz",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sapphire",
-      "displayName": "Sapphire",
-      "logoName": "private.png"
-    },
-    {
-      "id": "marauder",
-      "displayName": "Marauder",
-      "logoName": "private.png"
-    },
-    {
-      "id": "reaper",
-      "displayName": "Reaper",
-      "logoName": "private.png"
-    },
-    {
-      "id": "hellbat",
-      "displayName": "Hellbat",
-      "logoName": "private.png"
-    },
-    {
-      "id": "siege-tank",
-      "displayName": "Siege Tank",
-      "logoName": "private.png"
-    },
-    {
-      "id": "viking",
-      "displayName": "Viking",
-      "logoName": "private.png"
-    },
-    {
-      "id": "medivac",
-      "displayName": "Medivac",
-      "logoName": "private.png"
-    },
-    {
-      "id": "blizzard",
-      "displayName": "Blizzard",
-      "logoName": "private.png"
-    },
-    {
-      "id": "summit",
-      "displayName": "Summit",
-      "logoName": "private.png"
-    },
-    {
-      "id": "ember",
-      "displayName": "Ember",
-      "logoName": "private.png"
-    },
-    {
-      "id": "torch",
-      "displayName": "Torch",
-      "logoName": "private.png"
-    },
-    {
-      "id": "chocolate",
-      "displayName": "Chocolate",
-      "logoName": "private.png"
-    },
-    {
-      "id": "galapagos",
-      "displayName": "Galapagos",
-      "logoName": "private.png"
-    },
-    {
-      "id": "banshee_2",
-      "displayName": "Banshee",
-      "logoName": "private.png"
-    },
-    {
-      "id": "raven",
-      "displayName": "Raven",
-      "logoName": "private.png"
-    },
-    {
-      "id": "liberator",
-      "displayName": "Liberator",
-      "logoName": "private.png"
-    },
-    {
       "id": "quiver",
       "displayName": "QuiverAI",
       "logoName": "quiverai-logo.png",
@@ -13243,144 +13138,14 @@
       "website": "https://pruna.ai"
     },
     {
-      "id": "zealot",
-      "displayName": "Zealot",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sprinter",
-      "displayName": "Sprinter",
-      "logoName": "private.png"
-    },
-    {
-      "id": "battlecruiser",
-      "displayName": "battlecruiser",
-      "logoName": "private.png"
-    },
-    {
-      "id": "internal",
-      "displayName": "Internal",
-      "logoName": "private.png"
-    },
-    {
-      "id": "clawl-alpha",
-      "displayName": "clawl-alpha",
-      "logoName": "private.png"
-    },
-    {
       "id": "fal",
       "displayName": "Fal",
       "logoName": "fal-logo.png",
       "website": "https://fal.ai"
     },
     {
-      "id": "ghost",
-      "displayName": "ghost",
-      "logoName": "private.png"
-    },
-    {
-      "id": "hellion",
-      "displayName": "hellion",
-      "logoName": "private.png"
-    },
-    {
-      "id": "nova",
-      "displayName": "nova",
-      "logoName": "private.png"
-    },
-    {
-      "id": "probe",
-      "displayName": "probe",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sentry",
-      "displayName": "sentry",
-      "logoName": "private.png"
-    },
-    {
       "id": "sora",
       "displayName": "sora",
-      "logoName": "private.png"
-    },
-    {
-      "id": "zenith_alpha",
-      "displayName": "zenith_alpha",
-      "logoName": "private.png"
-    },
-    {
-      "id": "willow",
-      "displayName": "willow",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cedar",
-      "displayName": "cedar",
-      "logoName": "private.png"
-    },
-    {
-      "id": "oak",
-      "displayName": "oak",
-      "logoName": "private.png"
-    },
-    {
-      "id": "birch",
-      "displayName": "birch",
-      "logoName": "private.png"
-    },
-    {
-      "id": "caterpillar",
-      "displayName": "caterpillar",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cicada",
-      "displayName": "cicada",
-      "logoName": "private.png"
-    },
-    {
-      "id": "chrysalis",
-      "displayName": "chrysalis",
-      "logoName": "private.png"
-    },
-    {
-      "id": "firefly",
-      "displayName": "firefly",
-      "logoName": "private.png"
-    },
-    {
-      "id": "riftrunner",
-      "displayName": "riftrunner",
-      "logoName": "private.png"
-    },
-    {
-      "id": "apple",
-      "displayName": "apple",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pear",
-      "displayName": "pear",
-      "logoName": "private.png"
-    },
-    {
-      "id": "peach",
-      "displayName": "peach",
-      "logoName": "private.png"
-    },
-    {
-      "id": "tangerine",
-      "displayName": "tangerine",
-      "logoName": "private.png"
-    },
-    {
-      "id": "rider",
-      "displayName": "rider",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lochness",
-      "displayName": "lochness",
       "logoName": "private.png"
     },
     {
@@ -13400,12 +13165,6 @@
       "displayName": "OpenAI",
       "logoName": "chatgptlogo.png",
       "website": "https://openai.com"
-    },
-    {
-      "id": "aws",
-      "displayName": "AWS",
-      "logoName": "aws-logo.png",
-      "website": "aws.amazon.com"
     },
     {
       "id": "amazonnova",
@@ -13468,53 +13227,10 @@
       "website": "https://platform.moonshot.ai"
     },
     {
-      "id": "cohere",
-      "displayName": "Cohere",
-      "logoName": "cohere.png",
-      "website": "https://cohere.com/"
-    },
-    {
-      "id": "thudm",
-      "displayName": "THUDM",
-      "logoName": "thudm.png",
-      "website": "https://huggingface.co/zai-org/GLM-4-32B-0414"
-    },
-    {
       "id": "zhipu",
       "displayName": "Zhipu AI",
       "logoName": "zai-org.svg",
       "website": "https://www.zhipu.ai/"
-    },
-    {
-      "id": "the_world",
-      "displayName": "The World",
-      "logoName": "humanity-logo.png"
-    },
-    {
-      "id": "venus",
-      "displayName": "Venus",
-      "logoName": "private.png"
-    },
-    {
-      "id": "mercury",
-      "displayName": "Mercury",
-      "logoName": "private.png"
-    },
-    {
-      "id": "minimax_m2",
-      "displayName": "MiniMax",
-      "logoName": "minimax.png",
-      "website": "https://minimax.io"
-    },
-    {
-      "id": "deepmolt",
-      "displayName": "DeepMolt",
-      "logoName": "private.png"
-    },
-    {
-      "id": "deepocto",
-      "displayName": "DeepOcto",
-      "logoName": "private.png"
     },
     {
       "id": "primeintellect",
@@ -13583,79 +13299,9 @@
       "website": "https://fal.ai/models/fal-ai/kokoro/american-english"
     },
     {
-      "id": "mint",
-      "displayName": "Mint",
-      "logoName": "private.png"
-    },
-    {
-      "id": "summerset",
-      "displayName": "summerset",
-      "logoName": "private.png"
-    },
-    {
-      "id": "winterfall",
-      "displayName": "winterfall",
-      "logoName": "private.png"
-    },
-    {
-      "id": "spey",
-      "displayName": "spey",
-      "logoName": "private.png"
-    },
-    {
-      "id": "atrato",
-      "displayName": "atrato",
-      "logoName": "private.png"
-    },
-    {
-      "id": "buttercup",
-      "displayName": "buttercup",
-      "logoName": "private.png"
-    },
-    {
-      "id": "mars",
-      "displayName": "mars",
-      "logoName": "private.png"
-    },
-    {
-      "id": "neptune",
-      "displayName": "neptune",
-      "logoName": "private.png"
-    },
-    {
-      "id": "alpha_centauri",
-      "displayName": "alpha_centauri",
-      "logoName": "private.png"
-    },
-    {
       "id": "uibakery",
       "displayName": "UI Bakery",
       "logoName": "uibakery.png"
-    },
-    {
-      "id": "dolphin",
-      "displayName": "Dolphin",
-      "logoName": "dolphin.png"
-    },
-    {
-      "id": "robin",
-      "displayName": "Robin",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cardinal",
-      "displayName": "Cardinal",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sparrow",
-      "displayName": "Sparrow",
-      "logoName": "private.png"
-    },
-    {
-      "id": "bluebird",
-      "displayName": "Bluebird",
-      "logoName": "private.png"
     },
     {
       "id": "nvidia",
@@ -13664,199 +13310,9 @@
       "website": "https://nvidia.com"
     },
     {
-      "id": "emperor",
-      "displayName": "Emperor",
-      "logoName": "private.png"
-    },
-    {
-      "id": "rockhopper",
-      "displayName": "Rockhopper",
-      "logoName": "private.png"
-    },
-    {
-      "id": "macaroni",
-      "displayName": "Macaroni",
-      "logoName": "private.png"
-    },
-    {
-      "id": "mumble",
-      "displayName": "Mumble",
-      "logoName": "private.png"
-    },
-    {
-      "id": "hazel",
-      "displayName": "Hazel",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cherryblossom",
-      "displayName": "Cherry Blossom",
-      "logoName": "private.png"
-    },
-    {
-      "id": "hazelnut",
-      "displayName": "Hazelnut",
-      "logoName": "private.png"
-    },
-    {
-      "id": "chestnut",
-      "displayName": "Chestnut",
-      "logoName": "private.png"
-    },
-    {
-      "id": "honeycomb",
-      "displayName": "Honeycomb",
-      "logoName": "private.png"
-    },
-    {
-      "id": "candycane",
-      "displayName": "Candycane",
-      "logoName": "private.png"
-    },
-    {
-      "id": "marble",
-      "displayName": "Marble",
-      "logoName": "private.png"
-    },
-    {
-      "id": "ruby",
-      "displayName": "Ruby",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cactus",
-      "displayName": "Cactus",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lotus",
-      "displayName": "Lotus",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pluto",
-      "displayName": "Pluto",
-      "logoName": "private.png"
-    },
-    {
-      "id": "jupiter",
-      "displayName": "Jupiter",
-      "logoName": "private.png"
-    },
-    {
-      "id": "saturn",
-      "displayName": "Saturn",
-      "logoName": "private.png"
-    },
-    {
       "id": "sourceful",
       "displayName": "Sourceful",
       "logoName": "sourceful.png"
-    },
-    {
-      "id": "andromeda",
-      "displayName": "Andromeda",
-      "logoName": "private.png"
-    },
-    {
-      "id": "callisto",
-      "displayName": "Callisto",
-      "logoName": "private.png"
-    },
-    {
-      "id": "indigo",
-      "displayName": "Indigo",
-      "logoName": "private.png"
-    },
-    {
-      "id": "peppermint",
-      "displayName": "Peppermint",
-      "logoName": "private.png"
-    },
-    {
-      "id": "honeydew",
-      "displayName": "Honeydew",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lemonade",
-      "displayName": "Lemonade",
-      "logoName": "private.png"
-    },
-    {
-      "id": "vortex",
-      "displayName": "Vortex",
-      "logoName": "private.png"
-    },
-    {
-      "id": "violet",
-      "displayName": "Violet",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lavender",
-      "displayName": "Lavender",
-      "logoName": "private.png"
-    },
-    {
-      "id": "stalker",
-      "displayName": "stalker",
-      "logoName": "private.png"
-    },
-    {
-      "id": "salt",
-      "displayName": "salt",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pepper",
-      "displayName": "pepper",
-      "logoName": "private.png"
-    },
-    {
-      "id": "observer",
-      "displayName": "observer",
-      "logoName": "private.png"
-    },
-    {
-      "id": "argon",
-      "displayName": "argon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "krypton",
-      "displayName": "krypton",
-      "logoName": "private.png"
-    },
-    {
-      "id": "xenon",
-      "displayName": "xenon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "jumbo-dungeness",
-      "displayName": "jumbo-dungeness",
-      "logoName": "private.png"
-    },
-    {
-      "id": "radon",
-      "displayName": "radon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "dune",
-      "displayName": "Dune",
-      "logoName": "private.png"
-    },
-    {
-      "id": "dune_2",
-      "displayName": "Dune",
-      "logoName": "private.png"
-    },
-    {
-      "id": "carnation",
-      "displayName": "carnation",
-      "logoName": "private.png"
     },
     {
       "id": "smallestai",
@@ -13886,16 +13342,6 @@
       "displayName": "Verso",
       "logoName": "verso-icon.svg",
       "website": "https://get-verso.ai"
-    },
-    {
-      "id": "warp",
-      "displayName": "warp",
-      "logoName": "private.png"
-    },
-    {
-      "id": "oracle",
-      "displayName": "Oracle",
-      "logoName": "private.png"
     },
     {
       "id": "chatterbox",
@@ -13933,27 +13379,6 @@
       "website": "https://www.imagine.art"
     },
     {
-      "id": "orange",
-      "displayName": "orange",
-      "logoName": "private.png"
-    },
-    {
-      "id": "inworld_direct",
-      "displayName": "Inworld",
-      "logoName": "inworld-logo.png",
-      "website": "https://inworld.ai"
-    },
-    {
-      "id": "stampede",
-      "displayName": "stampede",
-      "logoName": "private.png"
-    },
-    {
-      "id": "seabed",
-      "displayName": "seabed",
-      "logoName": "private.png"
-    },
-    {
       "id": "hidream",
       "displayName": "HiDream",
       "logoName": "hidream.png",
@@ -13972,90 +13397,10 @@
       "website": "https://cartesia.ai"
     },
     {
-      "id": "oakland",
-      "displayName": "oakland",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sausalito",
-      "displayName": "sausalito",
-      "logoName": "private.png"
-    },
-    {
-      "id": "mantis",
-      "displayName": "Mantis",
-      "logoName": "private.png"
-    },
-    {
-      "id": "tomato",
-      "displayName": "tomato",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sunrise",
-      "displayName": "Sunrise",
-      "logoName": "private.png"
-    },
-    {
-      "id": "storyteller",
-      "displayName": "storyteller",
-      "logoName": "private.png"
-    },
-    {
       "id": "microsoft",
       "displayName": "Microsoft",
       "logoName": "microsoft.png",
       "website": "https://microsoft.ai"
-    },
-    {
-      "id": "comet",
-      "displayName": "comet",
-      "logoName": "private.png"
-    },
-    {
-      "id": "plaza",
-      "displayName": "plaza",
-      "logoName": "private.png"
-    },
-    {
-      "id": "babylon",
-      "displayName": "babylon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "babylon_2",
-      "displayName": "Reve 2.0",
-      "logoName": "private.png"
-    },
-    {
-      "id": "levi",
-      "displayName": "levi",
-      "logoName": "private.png"
-    },
-    {
-      "id": "may",
-      "displayName": "May",
-      "logoName": "private.png"
-    },
-    {
-      "id": "june",
-      "displayName": "June",
-      "logoName": "private.png"
-    },
-    {
-      "id": "waterfront",
-      "displayName": "waterfront",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lavacake",
-      "displayName": "lavacake",
-      "logoName": "private.png"
-    },
-    {
-      "id": "poppy",
-      "displayName": "poppy",
-      "logoName": "private.png"
     },
     {
       "id": "thinkingmachines",
@@ -14068,11 +13413,6 @@
       "displayName": "Ant Group",
       "logoName": "antgroup.png",
       "website": "https://www.antgroup.com"
-    },
-    {
-      "id": "silo",
-      "displayName": "silo",
-      "logoName": "private.png"
     },
     {
       "id": "nex-agi",
@@ -14097,26 +13437,6 @@
       "website": "https://lucidquery.com"
     },
     {
-      "id": "clover",
-      "displayName": "clover",
-      "logoName": "private.png"
-    },
-    {
-      "id": "marigold",
-      "displayName": "marigold",
-      "logoName": "private.png"
-    },
-    {
-      "id": "dahlia",
-      "displayName": "dahlia",
-      "logoName": "private.png"
-    },
-    {
-      "id": "zingster",
-      "displayName": "zingster",
-      "logoName": "private.png"
-    },
-    {
       "id": "rumik",
       "displayName": "Rumik AI",
       "logoName": "rumik-logo.png",
@@ -14129,55 +13449,10 @@
       "website": "https://www.longcatai.org"
     },
     {
-      "id": "swan",
-      "displayName": "swan",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lantern",
-      "displayName": "lantern",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cabylon",
-      "displayName": "cabylon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "carillon",
-      "displayName": "carillon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "carillon_2",
-      "displayName": "carillon_2",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lupine",
-      "displayName": "lupine",
-      "logoName": "private.png"
-    },
-    {
-      "id": "zinnia",
-      "displayName": "zinnia",
-      "logoName": "private.png"
-    },
-    {
       "id": "hithink",
       "displayName": "Hithink",
       "logoName": "hithink-logo.png",
       "website": "https://hithink.sg"
-    },
-    {
-      "id": "yosemite",
-      "displayName": "yosemite",
-      "logoName": "private.png"
-    },
-    {
-      "id": "evergreen",
-      "displayName": "evergreen",
-      "logoName": "private.png"
     },
     {
       "id": "perceptis",
@@ -14190,41 +13465,6 @@
       "displayName": "Playyy",
       "logoName": "playyy.png",
       "website": "https://playyy.ai"
-    },
-    {
-      "id": "snowflake",
-      "displayName": "Snowflake",
-      "logoName": "private.png"
-    },
-    {
-      "id": "stlouis",
-      "displayName": "stlouis",
-      "logoName": "private.png"
-    },
-    {
-      "id": "begonia",
-      "displayName": "begonia",
-      "logoName": "private.png"
-    },
-    {
-      "id": "camellia",
-      "displayName": "camellia",
-      "logoName": "private.png"
-    },
-    {
-      "id": "coffee",
-      "displayName": "coffee",
-      "logoName": "private.png"
-    },
-    {
-      "id": "latte",
-      "displayName": "latte",
-      "logoName": "private.png"
-    },
-    {
-      "id": "vanilla",
-      "displayName": "vanilla",
-      "logoName": "private.png"
     },
     {
       "id": "newport",
@@ -14245,69 +13485,9 @@
       "website": "https://genlabs.dev"
     },
     {
-      "id": "drift",
-      "displayName": "drift",
-      "logoName": "private.png"
-    },
-    {
-      "id": "seaside",
-      "displayName": "seaside",
-      "logoName": "private.png"
-    },
-    {
-      "id": "thistle",
-      "displayName": "thistle",
-      "logoName": "private.png"
-    },
-    {
-      "id": "fennel",
-      "displayName": "fennel",
-      "logoName": "private.png"
-    },
-    {
-      "id": "juniper",
-      "displayName": "juniper",
-      "logoName": "private.png"
-    },
-    {
-      "id": "magnolia",
-      "displayName": "magnolia",
-      "logoName": "private.png"
-    },
-    {
-      "id": "superstar",
-      "displayName": "superstar",
-      "logoName": "private.png"
-    },
-    {
       "id": "denali",
       "displayName": "Bland AI",
       "logoName": "bland_ai.png"
-    },
-    {
-      "id": "magnolia_2k",
-      "displayName": "magnolia_2k",
-      "logoName": "private.png"
-    },
-    {
-      "id": "zinc",
-      "displayName": "zinc",
-      "logoName": "private.png"
-    },
-    {
-      "id": "magnesium",
-      "displayName": "magnesium",
-      "logoName": "private.png"
-    },
-    {
-      "id": "immortal",
-      "displayName": "immortal",
-      "logoName": "private.png"
-    },
-    {
-      "id": "grogu",
-      "displayName": "grogu",
-      "logoName": "private.png"
     },
     {
       "id": "upstage",
@@ -14316,105 +13496,15 @@
       "website": "https://www.upstage.ai"
     },
     {
-      "id": "cortado",
-      "displayName": "cortado",
-      "logoName": "private.png"
-    },
-    {
-      "id": "ristretto",
-      "displayName": "ristretto",
-      "logoName": "private.png"
-    },
-    {
-      "id": "greenleaf",
-      "displayName": "greenleaf",
-      "logoName": "private.png"
-    },
-    {
-      "id": "apricot",
-      "displayName": "apricot",
-      "logoName": "private.png"
-    },
-    {
-      "id": "notebook",
-      "displayName": "notebook",
-      "logoName": "private.png"
-    },
-    {
-      "id": "fig",
-      "displayName": "fig",
-      "logoName": "private.png"
-    },
-    {
       "id": "human",
       "displayName": "Humanity",
       "logoName": "design-arena.png"
-    },
-    {
-      "id": "odysseus",
-      "displayName": "odysseus",
-      "logoName": "private.png"
-    },
-    {
-      "id": "amber",
-      "displayName": "amber",
-      "logoName": "private.png"
-    },
-    {
-      "id": "reef",
-      "displayName": "reef",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cove",
-      "displayName": "cove",
-      "logoName": "private.png"
     },
     {
       "id": "fish-audio",
       "displayName": "Fish Audio",
       "logoName": "fish-audio.png",
       "website": "https://fish.audio"
-    },
-    {
-      "id": "caffeine",
-      "displayName": "caffeine",
-      "logoName": "private.png"
-    },
-    {
-      "id": "decaf",
-      "displayName": "decaf",
-      "logoName": "private.png"
-    },
-    {
-      "id": "kestrel",
-      "displayName": "kestrel",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lighthouse",
-      "displayName": "lighthouse",
-      "logoName": "private.png"
-    },
-    {
-      "id": "beacon",
-      "displayName": "beacon",
-      "logoName": "private.png"
-    },
-    {
-      "id": "manitoba",
-      "displayName": "manitoba",
-      "logoName": "private.png"
-    },
-    {
-      "id": "montreal",
-      "displayName": "montreal",
-      "logoName": "private.png"
-    },
-    {
-      "id": "vermont",
-      "displayName": "vermont",
-      "logoName": "private.png"
     },
     {
       "id": "freya",
@@ -14446,25 +13536,10 @@
       "website": "https://www.hitem3d.ai"
     },
     {
-      "id": "salvador",
-      "displayName": "salvador",
-      "logoName": "private.png"
-    },
-    {
-      "id": "goldfish",
-      "displayName": "goldfish",
-      "logoName": "private.png"
-    },
-    {
       "id": "heygen",
       "displayName": "HeyGen",
       "logoName": "heygen.png",
       "website": "https://www.heygen.com"
-    },
-    {
-      "id": "mousey",
-      "displayName": "Mousey",
-      "logoName": "private.png"
     },
     {
       "id": "paperinstruments",
@@ -14491,116 +13566,16 @@
       "website": "https://www.anthropic.com/claude-code"
     },
     {
-      "id": "maple",
-      "displayName": "maple",
-      "logoName": "private.png"
-    },
-    {
-      "id": "aspen",
-      "displayName": "aspen",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cypress",
-      "displayName": "cypress",
-      "logoName": "private.png"
-    },
-    {
-      "id": "redwood",
-      "displayName": "redwood",
-      "logoName": "private.png"
-    },
-    {
-      "id": "halifax",
-      "displayName": "halifax",
-      "logoName": "private.png"
-    },
-    {
-      "id": "texas",
-      "displayName": "texas",
-      "logoName": "private.png"
-    },
-    {
-      "id": "vela",
-      "displayName": "vela",
-      "logoName": "private.png"
-    },
-    {
-      "id": "hemlock",
-      "displayName": "hemlock",
-      "logoName": "private.png"
-    },
-    {
-      "id": "larch",
-      "displayName": "larch",
-      "logoName": "private.png"
-    },
-    {
       "id": "tbc",
       "displayName": "TBC",
       "logoName": "tbc.png",
       "website": "https://www.tbc.co"
     },
     {
-      "id": "hayes",
-      "displayName": "hayes",
-      "logoName": "private.png"
-    },
-    {
-      "id": "cowhollow",
-      "displayName": "cowhollow",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pacheights",
-      "displayName": "pacheights",
-      "logoName": "private.png"
-    },
-    {
-      "id": "calfhollow",
-      "displayName": "calfhollow",
-      "logoName": "private.png"
-    },
-    {
-      "id": "utah",
-      "displayName": "utah",
-      "logoName": "private.png"
-    },
-    {
       "id": "sensenova",
       "displayName": "SenseNova",
       "logoName": "sensenova.png",
       "website": "https://www.sensenova.ai"
-    },
-    {
-      "id": "montana",
-      "displayName": "montana",
-      "logoName": "private.png"
-    },
-    {
-      "id": "arizona",
-      "displayName": "arizona",
-      "logoName": "private.png"
-    },
-    {
-      "id": "virginia",
-      "displayName": "virginia",
-      "logoName": "private.png"
-    },
-    {
-      "id": "kansas",
-      "displayName": "kansas",
-      "logoName": "private.png"
-    },
-    {
-      "id": "nebraska",
-      "displayName": "nebraska",
-      "logoName": "private.png"
-    },
-    {
-      "id": "godwit",
-      "displayName": "godwit",
-      "logoName": "private.png"
     },
     {
       "id": "creatify",
@@ -14615,55 +13590,10 @@
       "website": "https://aws.amazon.com/bedrock"
     },
     {
-      "id": "jetty",
-      "displayName": "jetty",
-      "logoName": "private.png"
-    },
-    {
-      "id": "pier",
-      "displayName": "pier",
-      "logoName": "private.png"
-    },
-    {
-      "id": "sleet",
-      "displayName": "sleet",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lychee-dc13",
-      "displayName": "lychee-dc13",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lychee-de1",
-      "displayName": "lychee-de1",
-      "logoName": "private.png"
-    },
-    {
-      "id": "michigan",
-      "displayName": "michigan",
-      "logoName": "private.png"
-    },
-    {
-      "id": "fjord",
-      "displayName": "fjord",
-      "logoName": "private.png"
-    },
-    {
       "id": "patientdesk",
       "displayName": "PatientDesk",
       "logoName": "spero-logo.png",
       "website": "https://spero.patientdesk.ai"
-    },
-    {
-      "id": "alaska",
-      "displayName": "alaska",
-      "logoName": "private.png"
-    },
-    {
-      "id": "lychee-fo4721",
-      "displayName": "lychee-fo4721",
-      "logoName": "private.png"
     }
   ],
   "pricing": [
@@ -18408,6 +17338,24 @@
       "id": "p-image-2-max",
       "image": {
         "perImage": 0.03
+      }
+    },
+    {
+      "id": "claude-opus-5-6",
+      "text": {
+        "input": 4,
+        "output": 20,
+        "cachedInput": 0.2,
+        "cacheWrite": 5
+      }
+    },
+    {
+      "id": "claude-sonnet-5-6",
+      "text": {
+        "input": 2,
+        "output": 10,
+        "cachedInput": 0.1,
+        "cacheWrite": 2.5
       }
     }
   ]
