@@ -1,7 +1,5 @@
 {
   "mappings": {
-    "/google.internal.waa.v1.Waa/Create": "google.internal.waa.v1.Waa/Create",
-    "/google.internal.waa.v1.Waa/Ping": "google.internal.waa.v1.Waa/Ping",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptCloudSqlTos": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptCloudSqlTos",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptTerms": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptTerms",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptTermsOfService": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/AcceptTermsOfService",
@@ -48,6 +46,7 @@
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateOrGetHostedProjectOAuthClient": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateOrGetHostedProjectOAuthClient",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateOttoAgent": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateOttoAgent",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreatePrompt": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreatePrompt",
+    "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateQuotaIncreaseRequest": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateQuotaIncreaseRequest",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSavedSystemInstruction": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSavedSystemInstruction",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSharedAppletDeployment": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSharedAppletDeployment",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSpace": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/CreateSpace",
@@ -231,6 +230,7 @@
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListOttoMemoryVolumes": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListOttoMemoryVolumes",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListPromos": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListPromos",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListPrompts": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListPrompts",
+    "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListQuotaIncreaseRequests": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListQuotaIncreaseRequests",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListQuotaModels": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListQuotaModels",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListRecentApplets": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListRecentApplets",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListSavedSystemInstructions": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListSavedSystemInstructions",
@@ -323,13 +323,8 @@
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ValidateCloudRunVanityUrl": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ValidateCloudRunVanityUrl",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/VerifyCloudProject": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/VerifyCloudProject",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/VerifyUser": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/VerifyUser",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandScopes": "google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandScopes",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandTestUser": "google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandTestUser",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/GenerateBrandLogo": "google.alkali.boq.makersuite.oauth.proto.OAuthService/GenerateBrandLogo",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/GetOAuthBrand": "google.alkali.boq.makersuite.oauth.proto.OAuthService/GetOAuthBrand",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/ListBrandTestUsers": "google.alkali.boq.makersuite.oauth.proto.OAuthService/ListBrandTestUsers",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/ListOAuthClients": "google.alkali.boq.makersuite.oauth.proto.OAuthService/ListOAuthClients",
-    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/UpdateBrandDetails": "google.alkali.boq.makersuite.oauth.proto.OAuthService/UpdateBrandDetails",
+    "/google.internal.waa.v1.Waa/Create": "google.internal.waa.v1.Waa/Create",
+    "/google.internal.waa.v1.Waa/Ping": "google.internal.waa.v1.Waa/Ping",
     "/google.internal.alkali.applications.makersuite.v1.applets.AppletGenerationService/CancelAgentTask": "google.internal.alkali.applications.makersuite.v1.applets.AppletGenerationService/CancelAgentTask",
     "/google.internal.alkali.applications.makersuite.v1.applets.AppletGenerationService/StreamRunAgentTask": "google.internal.alkali.applications.makersuite.v1.applets.AppletGenerationService/StreamRunAgentTask",
     "/google.alkali.boq.makersuite.makersuiteappletcontrol.proto.MakersuiteAppletControlService/CreateUserSnapshot": "google.alkali.boq.makersuite.makersuiteappletcontrol.proto.MakersuiteAppletControlService/CreateUserSnapshot",
@@ -337,6 +332,13 @@
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/GenerateDesignVariations": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/GenerateDesignVariations",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/GetAppletAgentFiles": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/GetAppletAgentFiles",
     "/google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListProxyAtRiskApplets": "google.internal.alkali.applications.makersuite.v1.MakerSuiteService/ListProxyAtRiskApplets",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandScopes": "google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandScopes",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandTestUser": "google.alkali.boq.makersuite.oauth.proto.OAuthService/AddBrandTestUser",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/GenerateBrandLogo": "google.alkali.boq.makersuite.oauth.proto.OAuthService/GenerateBrandLogo",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/GetOAuthBrand": "google.alkali.boq.makersuite.oauth.proto.OAuthService/GetOAuthBrand",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/ListBrandTestUsers": "google.alkali.boq.makersuite.oauth.proto.OAuthService/ListBrandTestUsers",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/ListOAuthClients": "google.alkali.boq.makersuite.oauth.proto.OAuthService/ListOAuthClients",
+    "/google.alkali.boq.makersuite.oauth.proto.OAuthService/UpdateBrandDetails": "google.alkali.boq.makersuite.oauth.proto.OAuthService/UpdateBrandDetails",
     "/google.alkali.boq.makersuite.makersuiteappletcontrol.proto.MakersuiteAppletControlService/StreamLogs": "google.alkali.boq.makersuite.makersuiteappletcontrol.proto.MakersuiteAppletControlService/StreamLogs",
     "/google.internal.alkali.applications.makersuite.v1.applets.AndroidEmulatorService/GetLogcat": "google.internal.alkali.applications.makersuite.v1.applets.AndroidEmulatorService/GetLogcat",
     "/google.internal.alkali.applications.makersuite.v1.applets.AndroidEmulatorService/GetScreenshot": "google.internal.alkali.applications.makersuite.v1.applets.AndroidEmulatorService/GetScreenshot",
@@ -390,5 +392,5 @@
     "index": "*# sourceMappingURL=prompt_run_settings_switcher.css.map */"
   },
   "types": {},
-  "timestamp": 1797841053279
+  "timestamp": 1797927786594
 }
