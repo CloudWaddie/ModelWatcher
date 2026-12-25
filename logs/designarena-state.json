@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798032488848,
+  "timestamp": 1798165039458,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -12089,6 +12089,29 @@
       "modeOf": "hy4-flash"
     },
     {
+      "id": "hy4.1-flash",
+      "displayName": "Hy4.1 Flash",
+      "provider": "tencent",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image"
+      ]
+    },
+    {
       "id": "gpt-6.2-astra-max",
       "displayName": "GPT-6.2 Astra (max)",
       "provider": "openai",
@@ -17217,6 +17240,14 @@
       "text": {
         "input": 0.07,
         "output": 0.281
+      }
+    },
+    {
+      "id": "hy4.1-flash",
+      "text": {
+        "input": 0.07,
+        "output": 0.281,
+        "cachedInput": 0.003
       }
     },
     {
