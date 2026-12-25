@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798165039458,
+  "timestamp": 1798193068730,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -7531,7 +7531,7 @@
       "id": "kimi-k2.7-code",
       "displayName": "Kimi K2.7 Code",
       "provider": "moonshot",
-      "active": true,
+      "active": false,
       "openSource": true,
       "router": false,
       "arenas": {
@@ -12103,6 +12103,27 @@
           "dataviz",
           "uicomponent",
           "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_dataviz",
+          "agon_godot",
+          "agentic_gamedev",
+          "agentic_3d",
+          "fullstack",
+          "fullstack_gamedev",
+          "mobileapps",
+          "nativeapps",
+          "agon_blender",
+          "agon_html",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
         ]
       },
       "vision": true,
@@ -12472,7 +12493,7 @@
       "displayName": "GLM-5.4",
       "provider": "zhipu",
       "active": true,
-      "openSource": false,
+      "openSource": true,
       "router": false,
       "arenas": {
         "models": [
@@ -12917,6 +12938,19 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "voxtral-mini-tts-3-1",
+      "displayName": "Voxtral Mini TTS 3.1",
+      "provider": "mistral",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "tts"
+        ]
+      }
     }
   ],
   "providers": [
@@ -13285,9 +13319,9 @@
     },
     {
       "id": "zhipu",
-      "displayName": "Zhipu AI",
+      "displayName": "Z.ai",
       "logoName": "zai-org.svg",
-      "website": "https://www.zhipu.ai/"
+      "website": "https://z.ai/"
     },
     {
       "id": "primeintellect",
@@ -17436,6 +17470,13 @@
         "output": 20,
         "cachedInput": 0.2,
         "cacheWrite": 5
+      }
+    },
+    {
+      "id": "voxtral-mini-tts-3-1",
+      "text": {
+        "input": 13,
+        "output": 0
       }
     }
   ]
