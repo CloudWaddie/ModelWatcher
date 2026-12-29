@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798193068730,
+  "timestamp": 1798505586607,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -11200,6 +11200,51 @@
       ]
     },
     {
+      "id": "kimi-k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
+      "provider": "moonshot",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "website",
+          "gamedev",
+          "3d",
+          "dataviz",
+          "uicomponent",
+          "svg"
+        ],
+        "agents": [
+          "agon_webapps",
+          "agon_slides",
+          "agon_slides_html",
+          "agon_dataviz",
+          "agon_godot",
+          "agentic_gamedev",
+          "agentic_3d",
+          "fullstack",
+          "fullstack_gamedev",
+          "mobileapps",
+          "nativeapps",
+          "agon_blender",
+          "agon_html",
+          "agon_code_art",
+          "agon_code_video",
+          "general_fallback",
+          "spreadsheet",
+          "agon_pdf",
+          "agon_video_edit"
+        ]
+      },
+      "vision": true,
+      "inputModalities": [
+        "text",
+        "image",
+        "video"
+      ]
+    },
+    {
       "id": "gpt-6.1-terra",
       "displayName": "GPT-6.1 Terra",
       "provider": "openai",
@@ -11257,6 +11302,28 @@
           "imagetovideo",
           "multitovideo"
         ]
+      },
+      "video": {
+        "generatesAudio": true
+      }
+    },
+    {
+      "id": "magi-2",
+      "displayName": "MAGI-2",
+      "provider": "sandai",
+      "active": true,
+      "openSource": true,
+      "router": false,
+      "arenas": {
+        "models": [
+          "video",
+          "imagetovideo",
+          "multitovideo",
+          "multimodaltovideo"
+        ]
+      },
+      "display": {
+        "logoName": "sandai.png"
       },
       "video": {
         "generatesAudio": true
@@ -13661,6 +13728,12 @@
       "displayName": "TBC",
       "logoName": "tbc.png",
       "website": "https://www.tbc.co"
+    },
+    {
+      "id": "sandai",
+      "displayName": "Sand AI",
+      "logoName": "sandai.png",
+      "website": "https://sand.ai"
     },
     {
       "id": "sensenova",
@@ -17002,6 +17075,14 @@
       }
     },
     {
+      "id": "kimi-k3.2-flash",
+      "text": {
+        "input": 0.3,
+        "output": 1.2,
+        "cachedInput": 0.006
+      }
+    },
+    {
       "id": "gpt-6.1-terra",
       "text": {
         "input": 1,
@@ -17020,6 +17101,12 @@
       "id": "mischief-2",
       "video": {
         "perSecond": 0.02
+      }
+    },
+    {
+      "id": "magi-2",
+      "video": {
+        "perSecond": 0.1
       }
     },
     {
