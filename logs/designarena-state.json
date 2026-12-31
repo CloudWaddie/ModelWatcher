@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798678609465,
+  "timestamp": 1798703468839,
   "models": [
     {
       "id": "qwen3-coder-480b-a35b-instruct",
@@ -13138,6 +13138,20 @@
         "text",
         "image"
       ]
+    },
+    {
+      "id": "qwen-image-3.5",
+      "displayName": "Qwen Image 3.5",
+      "provider": "alibaba",
+      "active": true,
+      "openSource": false,
+      "router": false,
+      "arenas": {
+        "models": [
+          "image",
+          "imagetoimage"
+        ]
+      }
     }
   ],
   "providers": [
@@ -17684,6 +17698,13 @@
       "text": {
         "input": 13,
         "output": 0
+      }
+    },
+    {
+      "id": "qwen-image-3.5",
+      "image": {
+        "perImage": 0.024,
+        "perImageEdit": 0.032
       }
     }
   ]
