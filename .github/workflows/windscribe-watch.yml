@@ -38,11 +38,13 @@ jobs:
           key: ${{ runner.os }}-windscribe-camoufox-${{ hashFiles('requirements.txt') }}
 
       - name: Install Camoufox
-        run: |
-          pip install -r requirements.txt
-          if [ "${{ steps.browser.outputs.cache-hit }}" != "true" ]; then
-            python -m camoufox fetch
-          fi
+        run: pip install -r requirements.txt
+
+      - name: Fetch Camoufox browser
+        if: steps.browser.outputs.cache-hit != 'true'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m camoufox fetch
 
       - name: Read Windscribe server tables
         run: python src/windscribe.py "$RUNNER_TEMP/windscribe.json"
