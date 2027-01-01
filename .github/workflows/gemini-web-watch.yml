@@ -27,8 +27,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  windscribe:
+    if: ${{ !inputs.sparkly_test && !inputs.sparkly_replay }}
+    uses: ./.github/workflows/windscribe-watch.yml
+    secrets:
+      SPARKLY_WEBHOOK: ${{ secrets.SPARKLY_WEBHOOK }}
+
   scan:
-    if: ${{ !inputs.sparkly_replay }}
+    needs: windscribe
+    if: ${{ !cancelled() && !inputs.sparkly_replay }}
     runs-on: ubuntu-latest
     timeout-minutes: 25
 

@@ -45,6 +45,22 @@ Unauthenticated multi-target scanner. A change in a site's **backend build** (`b
 - **LM Arena (Chatbot Arena)**: Tracks ELO, rankings, and specific model metadata updates.
 - **Design Arena**: Monitoring for design-related AI benchmarks.
 
+### Windscribe server status
+
+**Windscribe Server Watcher** runs before the normal Sparkly-enabled trackers on `master`
+(at least hourly), or manually from Actions. Sparkly test and replay runs skip it.
+Camoufox expands the [server tables](https://windscribe.com/vpn-servers) and matches
+the rendered rows to Windscribe's `WebsiteStatus` data by location and datacenter ID.
+It tracks additions, removals, moves, renames, maintenance and recovery, speed tiers,
+Free/Pro access, badges, protocol columns, P2P, on-site support and new metadata.
+Live load, network utilization and user counts are ignored.
+
+The first run saves `logs/windscribe-state.json` silently. Subsequent changes go
+directly to `SPARKLY_WEBHOOK` as Discord embeds, without AI review or `SPARKLY_DATA`.
+Overlapping runs queue and read the latest baseline. A failed scrape or delivery
+does not advance the baseline or prevent the original tracker from running.
+Run `node --test tests/windscribe.test.js` to test against a local webhook.
+
 ## 🛠️ Setup & Configuration
 
 ### Sparkly summaries

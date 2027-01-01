@@ -1,0 +1,82 @@
+name: Windscribe Server Watcher
+
+on:
+  workflow_dispatch:
+  workflow_call:
+    secrets:
+      SPARKLY_WEBHOOK:
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: windscribe-watch
+  queue: max
+
+jobs:
+  watch:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - uses: actions/cache@v4
+        id: browser
+        with:
+          path: |
+            ~/.cache/camoufox
+            ~/.cache/camoucat
+          key: ${{ runner.os }}-windscribe-camoufox-${{ hashFiles('requirements.txt') }}
+
+      - name: Install Camoufox
+        run: |
+          pip install -r requirements.txt
+          if [ "${{ steps.browser.outputs.cache-hit }}" != "true" ]; then
+            python -m camoufox fetch
+          fi
+
+      - name: Read Windscribe server tables
+        run: python src/windscribe.py "$RUNNER_TEMP/windscribe.json"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: Send server changes to Sparkly
+        env:
+          SPARKLY_WEBHOOK: ${{ secrets.SPARKLY_WEBHOOK }}
+        run: |
+          if [ -z "$SPARKLY_WEBHOOK" ]; then
+            echo "::warning::SPARKLY_WEBHOOK is missing; skipping Windscribe alerts and state"
+            exit 0
+          fi
+          node src/windscribe-watch.js "$RUNNER_TEMP/windscribe.json"
+
+      - name: Save Windscribe state
+        run: |
+          state=logs/windscribe-state.json
+          if [ ! -f "$state" ]; then exit 0; fi
+          git config user.name "ModelWatcher"
+          git config user.email "modelwatcher@github.com"
+          for attempt in 1 2 3; do
+            git fetch origin master
+            git reset --mixed origin/master
+            git add -f "$state"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "Update Windscribe server state"
+            if git push origin HEAD:master; then exit 0; fi
+            sleep $((attempt * 3))
+          done
+          exit 1
